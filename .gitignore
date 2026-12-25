@@ -1,0 +1,9 @@
+# Compiled binary
+bank
+
+# Runtime data files (may contain personal information)
+accounts.txt
+transactions.txt
+
+# macOS metadata
+.DS_Store
